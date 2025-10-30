@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulado Online - História e Cultura de Missão Velha</title>
+<style>
+  body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f0f4f8;
+    margin: 0;
+    padding: 0;
+  }
+  header {
+    background: #003366;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+  }
+  .container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0,0,0,0.1);
+    padding: 30px;
+  }
+  h1, h2 {
+    text-align: center;
+    color: #003366;
+  }
+  .question {
+    margin-bottom: 25px;
+  }
+  .options label {
+    display: block;
+    background: #f8f9fa;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .options label:hover {
+    background: #e6f0ff;
+  }
+  button {
+    background: #003366;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    font-size: 16px;
+  }
+  button:hover {
+    background: #0055aa;
+  }
+  .result, .gabarito {
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 25px;
+    padding: 15px;
+    background: #eef6ff;
+    border-radius: 6px;
+  }
+  .gabarito {
+    font-weight: normal;
+    text-align: left;
+    margin-top: 15px;
+    background: #fdfdfd;
+    border: 1px solid #ccc;
+    padding: 20px;
+  }
+  #downloadBtn {
+    display: none;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Simulado Online – História e Cultura de Missão Velha</h1>
+  <p>Prova objetiva – 15 questões de múltipla escolha</p>
+</header>
+
+<div class="container">
+  <form id="quizForm">
+    <div style="margin-bottom: 20px;">
+      <label><strong>Nome do participante:</strong></label>
+      <input type="text" id="userName" placeholder="Digite seu nome completo" required
+        style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #ccc;">
+    </div>
+
+    <!-- QUESTÕES -->
+    <div class="question"><h2>1. Em que ano foi fundada a Missão de São José, origem de Missão Velha?</h2>
+      <div class="options">
+        <label><input type="radio" name="q1" value="A"> A) 1707</label>
+        <label><input type="radio" name="q1" value="B"> B) 1683</label>
+        <label><input type="radio" name="q1" value="C"> C) 1748</label>
+        <label><input type="radio" name="q1" value="D"> D) 1824</label>
+        <label><input type="radio" name="q1" value="E"> E) 1870</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>2. Quem é o padroeiro de Missão Velha?</h2>
+      <div class="options">
+        <label><input type="radio" name="q2" value="A"> A) São José</label>
+        <label><input type="radio" name="q2" value="B"> B) São Sebastião</label>
+        <label><input type="radio" name="q2" value="C"> C) Nossa Senhora da Luz</label>
+        <label><input type="radio" name="q2" value="D"> D) Santo Antônio</label>
+        <label><input type="radio" name="q2" value="E"> E) São João Batista</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>3. Em que data Missão Velha foi emancipada politicamente?</h2>
+      <div class="options">
+        <label><input type="radio" name="q3" value="A"> A) 8 de novembro de 1864</label>
+        <label><input type="radio" name="q3" value="B"> B) 28 de janeiro de 1748</label>
+        <label><input type="radio" name="q3" value="C"> C) 8 de novembro de 1864</label>
+        <label><input type="radio" name="q3" value="D"> D) 14 de dezembro de 1965</label>
+        <label><input type="radio" name="q3" value="E"> E) 11 de julho de 1951</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>4. O Geopark Araripe é reconhecido pela UNESCO por ser:</h2>
+      <div class="options">
+        <label><input type="radio" name="q4" value="A"> A) O maior do mundo.</label>
+        <label><input type="radio" name="q4" value="B"> B) O primeiro geoparque da América Latina.</label>
+        <label><input type="radio" name="q4" value="C"> C) Um parque voltado apenas à fauna atual.</label>
+        <label><input type="radio" name="q4" value="D"> D) Criado em 2020.</label>
+        <label><input type="radio" name="q4" value="E"> E) Um projeto exclusivo do Ceará.</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>5. Qual é a lenda popular mais conhecida em Missão Velha?</h2>
+      <div class="options">
+        <label><input type="radio" name="q5" value="E"> A) O Goiabão</label>
+        <label><input type="radio" name="q5" value="A"> B) O Lobisomem</label>
+        <label><input type="radio" name="q5" value="B"> C) A Porca</label>
+        <label><input type="radio" name="q5" value="C"> D) O Poço Triste</label>
+        <label><input type="radio" name="q5" value="D"> E) O Caipora</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>6. O nome “Missão Velha” surgiu devido a:</h2>
+      <div class="options">
+        <label><input type="radio" name="q6" value="A"> A) Ser a primeira missão do Cariri, considerada “velha” em relação às outras.</label>
+        <label><input type="radio" name="q6" value="B"> B) Um antigo convento jesuíta da região.</label>
+        <label><input type="radio" name="q6" value="C"> C) Um povoado vizinho de mesmo nome.</label>
+        <label><input type="radio" name="q6" value="D"> D) Homenagem a um líder indígena.</label>
+        <label><input type="radio" name="q6" value="E"> E) Uma tradução indígena para “terra antiga”.</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>7. O principal rio que corta Missão Velha é o:</h2>
+      <div class="options">
+        <label><input type="radio" name="q7" value="A"> A) Rio Jaguaribe</label>
+        <label><input type="radio" name="q7" value="B"> B) Rio Salgado</label>
+        <label><input type="radio" name="q7" value="C"> C) Rio Granjeiro</label>
+        <label><input type="radio" name="q7" value="D"> D) Rio São Francisco</label>
+        <label><input type="radio" name="q7" value="E"> E) Rio Araripe</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>8. O antigo povo indígena que habitava a região era o povo:</h2>
+      <div class="options">
+        <label><input type="radio" name="q8" value="A"> A) Kariri</label>
+        <label><input type="radio" name="q8" value="B"> B) Tapuia</label>
+        <label><input type="radio" name="q8" value="C"> C) Pataxó</label>
+        <label><input type="radio" name="q8" value="D"> D) Tupi</label>
+        <label><input type="radio" name="q8" value="E"> E) Xucuru</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>9. Missão Velha pertence à microrregião do:</h2>
+      <div class="options">
+        <label><input type="radio" name="q9" value="A"> A) Cariri</label>
+        <label><input type="radio" name="q9" value="B"> B) Sertão Central</label>
+        <label><input type="radio" name="q9" value="C"> C) Vale do Jaguaribe</label>
+        <label><input type="radio" name="q9" value="D"> D) Litoral Leste</label>
+        <label><input type="radio" name="q9" value="E"> E) Inhamuns</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>10. Qual importante atração turística natural localiza-se em Missão Velha?</h2>
+      <div class="options">
+        <label><input type="radio" name="q10" value="A"> A) Cachoeira de Missão Velha</label>
+        <label><input type="radio" name="q10" value="B"> B) Pedra da Boca</label>
+        <label><input type="radio" name="q10" value="C"> C) Gruta de Ubajara</label>
+        <label><input type="radio" name="q10" value="D"> D) Lagoa Encantada</label>
+        <label><input type="radio" name="q10" value="E"> E) Serra do Araripe</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>11. O município faz divisa direta com qual destes municípios?</h2>
+      <div class="options">
+        <label><input type="radio" name="q11" value="A"> A) Barbalha</label>
+        <label><input type="radio" name="q11" value="B"> B) Crato</label>
+        <label><input type="radio" name="q11" value="C"> C) Abaiara</label>
+        <label><input type="radio" name="q11" value="D"> D) Jardim</label>
+        <label><input type="radio" name="q11" value="E"> E) Caririaçu</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>12. A festa de São José, padroeiro da cidade, acontece em:</h2>
+      <div class="options">
+        <label><input type="radio" name="q12" value="A"> A) Março</label>
+        <label><input type="radio" name="q12" value="B"> B) Setembro</label>
+        <label><input type="radio" name="q12" value="C"> C) Outubro</label>
+        <label><input type="radio" name="q12" value="D"> D) Dezembro</label>
+        <label><input type="radio" name="q12" value="E"> E) Janeiro</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>13. O Geossítio Cachoeira de Missão Velha destaca-se por:</h2>
+      <div class="options">
+        <label><input type="radio" name="q13" value="A"> A) Sua beleza cênica e fósseis encontrados nas rochas.</label>
+        <label><input type="radio" name="q13" value="B"> B) Ser o maior salto do Nordeste.</label>
+        <label><input type="radio" name="q13" value="C"> C) Abundância de ouro e pedras preciosas.</label>
+        <label><input type="radio" name="q13" value="D"> D) Ter águas termais medicinais.</label>
+        <label><input type="radio" name="q13" value="E"> E) Ser uma represa artificial.</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>14. A economia local de Missão Velha é baseada principalmente em:</h2>
+      <div class="options">
+        <label><input type="radio" name="q14" value="A"> A) Agricultura e comércio.</label>
+        <label><input type="radio" name="q14" value="B"> B) Indústria naval.</label>
+        <label><input type="radio" name="q14" value="C"> C) Turismo internacional.</label>
+        <label><input type="radio" name="q14" value="D"> D) Mineração pesada.</label>
+        <label><input type="radio" name="q14" value="E"> E) Produção de petróleo.</label>
+      </div>
+    </div>
+
+    <div class="question"><h2>15. Qual dessas personalidades históricas tem forte ligação com Missão Velha?</h2>
+      <div class="options">
+        <label><input type="radio" name="q15" value="A"> A) Padre Cícero</label>
+        <label><input type="radio" name="q15" value="B"> B) Lampião</label>
+        <label><input type="radio" name="q15" value="C"> C) Dom Pedro II</label>
+        <label><input type="radio" name="q15" value="D"> D) Frei Damião</label>
+        <label><input type="radio" name="q15" value="E"> E) José de Alencar</label>
+      </div>
+    </div>
+
+    <button type="button" onclick="checkAnswers()">Finalizar Prova</button>
+  </form>
+
+  <div class="result" id="result"></div>
+  <button id="downloadBtn" onclick="downloadPDF()">📄 Baixar Resultado em PDF</button>
+  <div id="gabarito" class="gabarito" style="display:none;"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+const correctAnswers = {
+  q1:"B", q2:"A", q3:"C", q4:"B", q5:"E", q6:"A", q7:"A", q8:"B", q9:"A", 
+  q10:"A", q11:"A", q12:"A", q13:"A", q14:"A", q15:"A"
+};
+
+function checkAnswers() {
+  let score = 0;
+  let total = Object.keys(correctAnswers).length;
+  for (let q in correctAnswers) {
+    let ans = document.querySelector(`input[name="${q}"]:checked`);
+    if (ans && ans.value === correctAnswers[q]) score++;
+  }
+  let erros = total - score;
+  let userName = document.getElementById("userName").value.trim();
+  if (!userName) { alert("Digite seu nome antes de finalizar!"); return; }
+
+  document.getElementById("result").innerHTML = `
+    <p>✅ <strong>${userName}</strong>, você acertou <strong>${score}</strong> de ${total} questões.</p>
+    <p>❌ Erros: ${erros}</p>
+    <p>💯 Aproveitamento: ${(score/total*100).toFixed(1)}%</p>`;
+  
+  // Exibe o botão e o gabarito
+  document.getElementById("downloadBtn").style.display = "block";
+  showGabarito();
+}
+
+function showGabarito() {
+  let output = "<h3>📘 Gabarito Oficial</h3><ul>";
+  let i = 1;
+  for (let q in correctAnswers) {
+    output += `<li><strong>Questão ${i}:</strong> Alternativa <b>${correctAnswers[q]}</b></li>`;
+    i++;
+  }
+  output += "</ul>";
+  let g = document.getElementById("gabarito");
+  g.innerHTML = output;
+  g.style.display = "block";
+}
+
+function downloadPDF() {
+  const { jsPDF } = window.jspdf;
+  let doc = new jsPDF();
+  let name = document.getElementById("userName").value;
+  let resultText = document.getElementById("result").innerText;
+  let gabaritoText = document.getElementById("gabarito").innerText;
+  doc.text("Simulado Online – História e Cultura de Missão Velha", 10, 10);
+  doc.text("Participante: " + name, 10, 20);
+  doc.text(resultText, 10, 35);
+  doc.text("Gabarito:", 10, 55);
+  doc.text(gabaritoText, 10, 65);
+  doc.save("resultado-simulado.pdf");
+}
+</script>
+
+</body>
+</html>
